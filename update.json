@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/gaijen1991-ux/tracklab-releases/releases/download/v1.1/Tracklab-1.1.apk",
-  "sha256": "aa4fb99a05122cebb2fe8e6cb8ecd4011465604048defe2bb2e4dc02d27a1540",
-  "size": 25081757,
-  "changelog": "Релизы, Поиск и Студия; удобный браузер; вход держится до ручного выхода; исправления по проверке кода; автообновление."
+  "versionCode": 14,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/gaijen1991-ux/tracklab-releases/releases/download/v1.2/Tracklab-1.2.apk",
+  "sha256": "b97a16e2d4e731c1a63d7774d7948e0afe8cacaaf2d1921d794c696e0579160b",
+  "size": 17533036,
+  "changelog": "Доходы со всех источников; импорт CSV/XLSX отчётов; итог в рублях по курсу ЦБ; исправления по проверке кода."
 }
