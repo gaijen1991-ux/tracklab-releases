@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/gaijen1991-ux/tracklab-releases/releases/download/v1.4/Tracklab-1.4.apk",
-  "sha256": "7d8728a72f548d06fc77cde473036d61d9d62e7bed1bb935cd1d105075580208",
-  "size": 18206608,
-  "changelog": "Кассета на главной: катушки крутятся под трек, стрелка VU в такт музыке; исправления по проверке кода"
+  "versionCode": 17,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/gaijen1991-ux/tracklab-releases/releases/download/v1.5/Tracklab-1.5.apk",
+  "sha256": "c9d1a28ddaf3f50220fadb2aaab109492a25dc3388474af6916fa8a559a3b66e",
+  "size": 35196541,
+  "changelog": "12 полных тем оформления V1.0 и V2.0: живые цифры и время трека, крутилки громкости и баланса, вращение катушек, пластинок и дисков; исправления по проверке кода"
 }
