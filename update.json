@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/gaijen1991-ux/tracklab-releases/releases/download/v1.5/Tracklab-1.5.apk",
-  "sha256": "c9d1a28ddaf3f50220fadb2aaab109492a25dc3388474af6916fa8a559a3b66e",
-  "size": 35196541,
-  "changelog": "12 полных тем оформления V1.0 и V2.0: живые цифры и время трека, крутилки громкости и баланса, вращение катушек, пластинок и дисков; исправления по проверке кода"
+  "versionCode": 18,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/gaijen1991-ux/tracklab-releases/releases/download/v1.6/Tracklab-1.6.apk",
+  "sha256": "72603c2da278dcd29b8056ca3192a778a5d7a8efb323708f24e2d2118cf8cf57",
+  "size": 34422047,
+  "changelog": "Чистый слоистый дизайн всех 12 тем без заплаток: точное вращение катушек и пластинок, блеск Граммофона, стрелки VU в границах стекла, живой эквалайзер и перемотка по дорожке, подсветка кнопок.\n"
 }
